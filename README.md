@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="screenshots/logo.png" width="120" alt="Corvex logo">
 </p>
 
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BoingooTV/Corvex/releases/latest"><b>â¬‡ Download the latest version</b></a>
+  <a href="https://github.com/BoingooTV/Corvex/releases/latest"><b>⬇ Download the latest version</b></a>
 </p>
 
 ---
@@ -24,12 +24,17 @@
 | **Dashboard** | Health score, live CPU / GPU / RAM graphs, one-click boost |
 | **System Specs** | CPU, GPU, memory, storage, motherboard, displays and network in one place |
 | **Health Check** | Finds problems with power, gaming settings, drivers, stability, security and storage, with one-click fixes |
+| **Benchmark** | 40-second CPU, memory and disk test with one score, compared run to run |
 | **Optimize** | Real Windows tweaks for performance, gaming, input, network, privacy and services. Options that don't fit your PC are hidden |
+| **Power & Gaming** | Corvex Gaming, Balanced and Quiet power plans. Switches to Gaming when a game starts, and a gaming session pauses notifications and Windows Update and closes apps you pick |
+| **Appearance & Display** | Visual-effects presets or per-effect switches, Explorer and taskbar tweaks, max refresh rate, HDR and Night light |
 | **Game Tweaker** | Finds your games through Steam, Epic, EA, Ubisoft, GOG and Battle.net and tunes their settings files for FPS and lower input lag |
 | **Network** | Tunes your Ethernet or Wi-Fi adapter, then runs a before-and-after speed test and undoes anything that made it worse |
-| **Processes & Cleaner** | See what's using your PC and clear temp files, caches and crash dumps |
+| **Apps & Startup** | Startup manager, preinstalled-app remover (reinstall from the Store any time), app updates through winget and GPU driver age |
+| **Processes, Cleaner & Disk Space** | See what's using your PC, clear temp files and caches, and find which folders fill your drives |
 | **Backup & Restore** | Every change is saved with the value it replaced. Undo one tweak or everything |
 | **Safety Center** | Keeps System Restore on, checks for updates, and explains the risks of every kind of tweak |
+| **Settings** | System tray with quick actions, light theme, text size, weekly maintenance, and profile export/import |
 
 ![Optimize page](screenshots/optimize.png)
 
@@ -56,7 +61,6 @@ Corvex updates itself: when a new version is out, it asks before installing it. 
 
 ## Created by Julian Ronchetti
 
-[Twitch](https://www.twitch.tv/boingoo) Â· [Discord](https://discord.com/users/301086842227523585) Â· [X](https://x.com/boingootv) Â· [Instagram](https://www.instagram.com/boingootv)
+[Twitch](https://www.twitch.tv/boingoo) · [Discord](https://discord.com/users/301086842227523585) · [X](https://x.com/boingootv) · [Instagram](https://www.instagram.com/boingootv)
 
 <sub>Corvex is an independent project and is not affiliated with Microsoft, Valve, Epic Games, Electronic Arts, Ubisoft, GOG, Blizzard, Riot Games, Rockstar Games, Mojang or any other company named here. All trademarks belong to their owners.</sub>
-
