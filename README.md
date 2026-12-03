@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BoingooTV/Corvex/releases/latest"><b>⬇ Download the latest version</b></a>
+  <a href="https://github.com/BoingooTV/Corvex/releases/latest"><b>⬇ Download the latest version</b></a><br>
+  Installer or portable: run it from a USB stick without installing
 </p>
 
 ---
@@ -50,6 +51,20 @@
 Corvex updates itself: when a new version is out, it asks before installing it. Every download is checked against the SHA-256 checksum GitHub publishes for the release.
 
 **Requirements:** Windows 10 or 11, 64-bit.
+
+## Portable version
+
+Run Corvex from a USB stick or any folder, without installing it.
+
+1. Download **Corvex-Portable-x.y.z.zip** from the [latest release](https://github.com/BoingooTV/Corvex/releases/latest).
+2. Copy the **Corvex** folder from the zip to your USB stick or wherever you like.
+3. Run **Corvex.exe**. Like the installed version, it asks for administrator rights.
+
+Keep **Corvex.portable** next to Corvex.exe: that file is what makes it portable. Corvex then saves its settings, logs and the backups of your original settings in a **CorvexData** folder beside the exe, with a separate folder for each PC. Corvex keeps nothing of its own in the PC's user folders.
+
+To undo tweaks on a PC later, plug the same stick in and run Corvex from it, so don't delete CorvexData while tweaks are still on. The portable version updates itself too, by replacing Corvex.exe in place.
+
+Start with Windows and scheduled weekly maintenance are only in the installed version, because both need Corvex to stay in one place. You can still run maintenance by hand from Settings.
 
 ## Safety
 
