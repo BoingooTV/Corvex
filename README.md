@@ -26,6 +26,7 @@
 | **Health Check** | Finds problems with power, gaming settings, drivers, stability, security and storage, with one-click fixes. Explains blue-screen stop codes in plain English |
 | **Benchmark** | 40-second CPU, memory and disk test with one score, compared run to run |
 | **Optimize** | Real Windows tweaks for performance, gaming, input, network, privacy and services. Options that don't fit your PC are hidden |
+| **NVIDIA driver settings** | The NVIDIA Control Panel settings that matter for games: power mode, Low Latency Mode, shader cache, refresh rate, threaded optimization, V-Sync and a G-SYNC frame cap worked out from your monitor. Exports an NVIDIA Profile Inspector file (.nip). Only shown on PCs with an NVIDIA graphics card |
 | **Power & Gaming** | Corvex Gaming, Balanced and Quiet power plans. Switches to Gaming when a game starts, and a gaming session pauses notifications and Windows Update and closes apps you pick. Battery health on laptops |
 | **Appearance & Display** | Visual-effects presets or per-effect switches, Explorer and taskbar tweaks, max refresh rate, HDR and Night light |
 | **Game Tweaker** | Finds your games through Steam, Epic, EA, Ubisoft, GOG and Battle.net and tunes their settings files for FPS and lower input lag. Picks which GPU each game runs on |
@@ -37,6 +38,8 @@
 | **Settings** | System tray with quick actions, light theme, text size, weekly maintenance, and profile export/import |
 
 ![Optimize page](screenshots/optimize.png)
+
+![NVIDIA driver settings](screenshots/nvidia.png)
 
 ## Install
 
@@ -59,8 +62,12 @@ Corvex updates itself: when a new version is out, it asks before installing it. 
 
 **Use Corvex at your own risk.** Read the full [Disclaimer & Risk Notice](DISCLAIMER.md) before installing.
 
+## Community
+
+Join the [Corvex Discord server](https://discord.gg/aX9kfpdDUn) for help, release notes, bug reports and suggestions. Pick the Update Pings role there to hear about every new version.
+
 ## Created by Julian Ronchetti
 
 [Twitch](https://www.twitch.tv/boingoo) · [Discord](https://discord.com/users/301086842227523585) · [X](https://x.com/boingootv) · [Instagram](https://www.instagram.com/boingootv)
 
-<sub>Corvex is an independent project and is not affiliated with Microsoft, Valve, Epic Games, Electronic Arts, Ubisoft, GOG, Blizzard, Riot Games, Rockstar Games, Mojang or any other company named here. All trademarks belong to their owners.</sub>
+<sub>Corvex is an independent project and is not affiliated with Microsoft, NVIDIA, Discord, Valve, Epic Games, Electronic Arts, Ubisoft, GOG, Blizzard, Riot Games, Rockstar Games, Mojang or any other company named here. All trademarks belong to their owners.</sub>
