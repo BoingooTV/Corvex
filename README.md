@@ -23,15 +23,15 @@
 |---|---|
 | **Dashboard** | Health score, live CPU / GPU / RAM graphs, one-click boost |
 | **System Specs** | CPU, GPU, memory, storage, motherboard, displays and network in one place |
-| **Health Check** | Finds problems with power, gaming settings, drivers, stability, security and storage, with one-click fixes |
+| **Health Check** | Finds problems with power, gaming settings, drivers, stability, security and storage, with one-click fixes. Explains blue-screen stop codes in plain English |
 | **Benchmark** | 40-second CPU, memory and disk test with one score, compared run to run |
 | **Optimize** | Real Windows tweaks for performance, gaming, input, network, privacy and services. Options that don't fit your PC are hidden |
-| **Power & Gaming** | Corvex Gaming, Balanced and Quiet power plans. Switches to Gaming when a game starts, and a gaming session pauses notifications and Windows Update and closes apps you pick |
+| **Power & Gaming** | Corvex Gaming, Balanced and Quiet power plans. Switches to Gaming when a game starts, and a gaming session pauses notifications and Windows Update and closes apps you pick. Battery health on laptops |
 | **Appearance & Display** | Visual-effects presets or per-effect switches, Explorer and taskbar tweaks, max refresh rate, HDR and Night light |
-| **Game Tweaker** | Finds your games through Steam, Epic, EA, Ubisoft, GOG and Battle.net and tunes their settings files for FPS and lower input lag |
+| **Game Tweaker** | Finds your games through Steam, Epic, EA, Ubisoft, GOG and Battle.net and tunes their settings files for FPS and lower input lag. Picks which GPU each game runs on |
 | **Network** | Tunes your Ethernet or Wi-Fi adapter, then runs a before-and-after speed test and undoes anything that made it worse |
-| **Apps & Startup** | Startup manager, preinstalled-app remover (reinstall from the Store any time), app updates through winget and GPU driver age |
-| **Processes, Cleaner & Disk Space** | See what's using your PC, clear temp files and caches, and find which folders fill your drives |
+| **Apps & Startup** | Startup manager, program uninstaller, preinstalled-app remover (reinstall from the Store any time), app updates through winget and GPU driver age |
+| **Processes, Cleaner & Disk Space** | See what's using your PC, clear temp files and caches, deep-clean old drivers, Windows.old and the update store, find which folders fill your drives and find duplicate files |
 | **Backup & Restore** | Every change is saved with the value it replaced. Undo one tweak or everything |
 | **Safety Center** | Keeps System Restore on, checks for updates, and explains the risks of every kind of tweak |
 | **Settings** | System tray with quick actions, light theme, text size, weekly maintenance, and profile export/import |
