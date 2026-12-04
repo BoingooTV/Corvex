@@ -34,7 +34,7 @@
 | **Network** | Tunes your Ethernet or Wi-Fi adapter, then runs a before-and-after speed test and undoes anything that made it worse |
 | **Apps & Startup** | Startup manager, program uninstaller, preinstalled-app remover (reinstall from the Store any time), app updates through winget and GPU driver age |
 | **Debloat** | One-click debloat with a full preview and a restore point first. Removes preinstalled apps, turns off telemetry, ads and suggestions, Copilot and AI features and Edge running in the background, stops Windows reinstalling promoted apps, and uninstalls OneDrive safely. Everything can be undone |
-| **Processes, Cleaner & Disk Space** | See what's using your PC, clear temp files and caches, deep-clean old drivers, Windows.old and the update store, find which folders fill your drives and find duplicate files |
+| **Processes, Cleaner & Disk Space** | See what's using your PC, clear temp files and caches, deep-clean old drivers, Windows.old and the update store, find which folders fill your drives and find duplicate files. Optimize drives defragments hard drives with a progress bar and a Stop button and sends TRIM to SSDs (an SSD is never defragmented), using Windows' own optimizer |
 | **Backup & Restore** | Every change is saved with the value it replaced. Undo one tweak or everything |
 | **Safety Center** | Keeps System Restore on, checks for updates, and explains the risks of every kind of tweak |
 | **Settings** | System tray with quick actions, light theme, text size, weekly maintenance, and profile export/import |
