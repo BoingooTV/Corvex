@@ -1,4 +1,4 @@
-﻿# CORVEX - DISCLAIMER, RISK NOTICE AND BEST PRACTICES (version 1)
+# CORVEX - DISCLAIMER, RISK NOTICE AND BEST PRACTICES (version 2)
 
 Please read this before installing or using Corvex. By installing or using Corvex you confirm that you have read, understood and accepted everything below.
 
@@ -15,6 +15,7 @@ To the fullest extent permitted by law, the author of Corvex (Julian Ronchetti) 
 - Registry and service changes can turn off Windows features you rely on, or cause problems after a Windows update.
 - Some tweaks trade safety, power use or convenience for speed. Read each description and its risk label (Safe, Moderate, Advanced) before turning it on.
 - Performance power settings on laptops shorten battery life, raise temperatures and fan noise, and can cause thermal throttling.
+- Overclocking, undervolting and BIOS changes can crash the PC, lose unsaved work and, in rare cases, damage hardware or void its warranty. Corvex limits and tests these changes, but can't rule this out.
 - Network adapter tuning restarts the adapter, which briefly drops your connection, and some settings can lower speed on certain routers or drivers.
 - Game settings edits change only the settings files a game saves for itself, never game files or memory. Even so, game publishers set their own rules, and you are responsible for following each game's terms of service and anti-cheat policies.
 - The Cleaner permanently deletes the files you select. Deleted files cannot be restored by Corvex.
@@ -30,7 +31,7 @@ To the fullest extent permitted by law, the author of Corvex (Julian Ronchetti) 
 - If something goes wrong, use Backup & Restore in Corvex, or Windows System Restore, to go back.
 
 ## 6. PRIVACY
-Corvex runs locally and does not collect or send personal data or telemetry. It connects to the internet only to run a speed test you start (Cloudflare) and to check for and download Corvex updates (GitHub).
+Corvex runs locally. It has no account and sends no telemetry. It connects to the internet only for speed tests, pings, driver checks, updates and the other features listed on its About page under "Privacy: every address Corvex contacts". That list names each address and what is sent there, and nothing else is sent. As with any website, each server sees your public IP address.
 
 ## 7. TRADEMARKS
 Corvex is an independent project and is not affiliated with, endorsed by or sponsored by Microsoft, NVIDIA, AMD, Intel, Valve, Epic Games, Electronic Arts, Ubisoft, GOG, Blizzard, Riot Games, Rockstar Games, Mojang or any game developer or publisher. All product names and trademarks belong to their owners.
